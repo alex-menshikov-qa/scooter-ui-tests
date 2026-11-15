@@ -1,5 +1,7 @@
 # Scooter UI Tests
 
+> **Moved.** These tests now run against my own test stand, [space-shuttle-qa-stand](https://github.com/alex-menshikov-qa/space-shuttle-qa-stand), in `tests/ui/rental/`. This repository is archived and kept for history.
+
 UI test automation project for a scooter rental web application.
 
 The project demonstrates automated browser testing with Python, pytest, Selenium WebDriver, the Page Object Model, and Allure reports: parametrized user flows, page objects with locators grouped by page, and step-by-step reporting.
